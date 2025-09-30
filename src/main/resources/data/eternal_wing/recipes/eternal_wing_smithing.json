@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "minecraft:nether_star"
+  },
+  "base": {
+    "item": "minecraft:elytra"
+  },
+  "result": {
+    "item": "eternal_wing:eternal_wing"
+  },
+  "template": {
+    "item": "minecraft:beacon"
+  }
+}
